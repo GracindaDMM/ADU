@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Accessible Persona Card — Ilya</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header role="banner" aria-label="Page header">
+    <div>
+       <h3 id="page-title">Accessible persona card</h3>
+    </div>
+
+    <div class="controls" role="region" aria-label="Interface controls">
+      <!-- Language toggle -->
+      <div>
+        <label for="lang-select" class="sr-only">Language</label>
+        <select id="lang-select" aria-label="Select language" title="Select language">
+          <option value="en" selected>English</option>
+          <option value="pt">Português</option>
+        </select>
+      </div>
+
+      <!-- Zoom controls -->
+      <div role="group" aria-label="Zoom controls">
+        <button id="zoom-in" aria-label="Increase text size">A+</button>
+        <button id="zoom-reset" aria-label="Reset text size">A</button>
+        <button id="zoom-out" aria-label="Decrease text size">A−</button>
+      </div>
+
+      <!-- TTS global -->
+      <div>
+        <button id="read-all" class="tts-btn" aria-label="Read all text aloud">🔊 Read</button>
+      </div>
+    </div>
+  </header>
+
+<main id="main-content" role="main" aria-labelledby="page-title">
+  <article class="persona-card" aria-labelledby="page-title">
+    <!-- Coluna 1 - Título e imagem -->
+    <div class="persona-title-column">
+      <h1 id="persona-title">Senior staff member who is blind</h1>
+      <figure>
+        <img src="imagens/ilustracao_ilya.png"
+             alt="Portrait illustration of Ilya, a senior woman wearing sunglasses, smiling." />
+      </figure>
+    </div>
+
+    <!-- Coluna 2 -  Original -->
+    <section class="card-block" id="full-text-en" lang="en">
+      <h2>Original (Full)</h2>
+      <p id="full-paragraph-en" tabindex="0" data-ttslang="en-GB">
+        Ilya is blind. As the chief accountant at an insurance company, she uses a screen reader and smartphone to access the web. Her screen reader and her phone accessibility features provide her with information about the applications, and text content in a speech output form. When accessing web content, the screen reader reads aloud the structural information of a page, including headings, column and row headers in tables, links, and form controls, enabling her to navigate the page, submit forms, and access information. She listens to and understands speech output at a high speed. Sites that are not properly coded and do not include alt text descriptions on images are unnavigable and require a lot of time to read text from the top of the page to the bottom. Occasionally she finds herself trapped in areas on a page, unable to move to another area. As a senior member of her organization, Ilya provides training to employees using video conferencing, chat, document and slide sharing. Her staff evaluated many tools before finding an application with accessibility features that meet the needs of a staff with diverse abilities.
+      </p>
+      <div class="controls-inline">
+        <button class="tts-btn" data-read-target="full-paragraph-en" aria-label="Read original text">🔊 Read full</button>
+      </div>
+    </section>
+
+    <!-- Coluna 3 - Simplified -->
+    <section class="card-block" id="simple-text-en" lang="en">
+      <h2>Simplified (Easy-to-read)</h2>
+      <p id="simple-paragraph-en" tabindex="0" data-ttslang="en-GB">
+        Ilya is blind. She works as a chief accountant in an insurance company. She uses a screen reader and smartphone to read text and use the web. The screen reader speaks words, helps her move through pages, fill forms and find information. Some websites are hard to use because they have no image descriptions or clear structure. This can be slow and confusing. She teaches her coworkers how to use video calls, chat and document sharing. Her team tested many apps and found one that works well for many people.
+      </p>
+      <div class="controls-inline">
+        <button class="tts-btn" data-read-target="simple-paragraph-en" aria-label="Read simplified text">🔊 Read simple</button>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div>
+    <p><strong>Project:</strong> Accessible alternative for one persona card.</p>
+    <p>This project was developed by Gracinda Marigorta as part of the course Accessibility and Universal Design in the Master's program in Design and Multimedia.</p>
+  </div>
+  <div>
+    <h3>Contact</h3>
+    <p>If you have questions or suggestions regarding accessibility, please contact: <a href="mailto:accessibility@example.com">accessibility@example.com</a></p>
+    <p>&copy; 2025 Accessible Persona Card Project</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
